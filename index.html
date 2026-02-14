@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mavi Hap mı Kırmızı Hap mı?</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: black;
+            color: white;
+        }
+
+        h1 {
+            margin-top: 60px;
+            font-size: 26px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 12px;
+            margin: 20px;
+            cursor: pointer;
+        }
+
+        .blue {
+            background-color: blue;
+            color: white;
+        }
+
+        .red {
+            background-color: red;
+            color: white;
+        }
+
+        #result {
+            margin-top: 40px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mavi hap mı kırmızı hap mı?</h1>
+
+    <button class="blue" onclick="blueClick()">Mavi Hap</button>
+    <button class="red" onclick="redClick()">Kırmızı Hap</button>
+
+    <div id="result"></div>
+
+    <script>
+        function blueClick() {
+            document.body.style.backgroundColor = "blue";
+            document.getElementById("result").innerHTML =
+                "Seyidin annesi ile mutlu bir hayat geçiriyorsun.";
+        }
+
+        function redClick() {
+            document.body.style.backgroundColor = "darkred";
+            document.getElementById("result").innerHTML =
+                "Kurtuluş yok... Gene seyidin annesi senin.";
+        }
+    </script>
+
+</body>
+</html>
